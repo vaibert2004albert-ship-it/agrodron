@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Агродрон над полем">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9f9ff"/>
+      <stop offset=".48" stop-color="#93dbfc"/>
+      <stop offset="1" stop-color="#4aabea"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".22" r=".62">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1f6eb3"/>
+      <stop offset=".5" stop-color="#3f97d8"/>
+      <stop offset="1" stop-color="#1f6eb3"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#halo)"/>
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.4"/>
+
+  <!-- wavy field stripes -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M6 34.5 C13 30.5 20 38.5 27 34.5 S41 30.5 48 34.5 S56 34 58 33.5" stroke="url(#field)" stroke-width="2.1" opacity=".75"/>
+    <path d="M6 39.5 C13 35.5 20 43.5 27 39.5 S41 35.5 48 39.5 S56 39 58 38.5" stroke="#2c80c6" stroke-width="2.3" opacity=".85"/>
+    <path d="M6 44.5 C13 40.5 20 48.5 27 44.5 S41 40.5 48 44.5 S56 44 58 43.5" stroke="#1d64a8" stroke-width="2.5" opacity=".9"/>
+    <path d="M6 49.5 C13 45.5 20 53.5 27 49.5 S41 45.5 48 49.5 S56 49 58 48.5" stroke="#2c80c6" stroke-width="2.2" opacity=".7"/>
+  </g>
+
+  <!-- sprayer drone -->
+  <g>
+    <line x1="26" y1="17.5" x2="14" y2="13" stroke="#0f4a75" stroke-width="2" stroke-linecap="round"/>
+    <line x1="38" y1="17.5" x2="50" y2="13" stroke="#0f4a75" stroke-width="2" stroke-linecap="round"/>
+    <ellipse cx="13.5" cy="12.2" rx="7.2" ry="2.2" fill="#0f4a75"/>
+    <ellipse cx="50.5" cy="12.2" rx="7.2" ry="2.2" fill="#0f4a75"/>
+    <rect x="23.5" y="14.6" width="17" height="7.4" rx="3.4" fill="#0f4a75"/>
+    <rect x="26.5" y="20.4" width="11" height="4.6" rx="2.2" fill="#1b6aa3"/>
+    <path d="M27 27.5v3.2M32 27.5v4M37 27.5v3.2" stroke="#1b6aa3" stroke-width="1.6" stroke-linecap="round" opacity=".85"/>
+  </g>
+
+  <!-- blue wheat ears at the bottom -->
+  <g fill="#17589a">
+    <path d="M17 60 C16 55 15 51 13.5 46" fill="none" stroke="#17589a" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="12.4" cy="45" rx="1.7" ry="2.9" transform="rotate(-24 12.4 45)"/>
+    <ellipse cx="15.7" cy="46.2" rx="1.7" ry="2.9" transform="rotate(22 15.7 46.2)"/>
+    <ellipse cx="13.6" cy="49.4" rx="1.7" ry="2.9" transform="rotate(-24 13.6 49.4)"/>
+    <ellipse cx="16.7" cy="50.8" rx="1.7" ry="2.9" transform="rotate(22 16.7 50.8)"/>
+    <ellipse cx="14.8" cy="54" rx="1.7" ry="2.9" transform="rotate(-24 14.8 54)"/>
+    <ellipse cx="17.8" cy="55.4" rx="1.7" ry="2.9" transform="rotate(22 17.8 55.4)"/>
+
+    <path d="M47 60 C48 55 49 51 50.5 46" fill="none" stroke="#17589a" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="51.6" cy="45" rx="1.7" ry="2.9" transform="rotate(24 51.6 45)"/>
+    <ellipse cx="48.3" cy="46.2" rx="1.7" ry="2.9" transform="rotate(-22 48.3 46.2)"/>
+    <ellipse cx="50.4" cy="49.4" rx="1.7" ry="2.9" transform="rotate(24 50.4 49.4)"/>
+    <ellipse cx="47.3" cy="50.8" rx="1.7" ry="2.9" transform="rotate(-22 47.3 50.8)"/>
+    <ellipse cx="49.2" cy="54" rx="1.7" ry="2.9" transform="rotate(24 49.2 54)"/>
+    <ellipse cx="46.2" cy="55.4" rx="1.7" ry="2.9" transform="rotate(-22 46.2 55.4)"/>
+  </g>
+</svg>

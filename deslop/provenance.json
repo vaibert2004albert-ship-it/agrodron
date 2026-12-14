@@ -1,0 +1,76 @@
+{
+  "repository": "https://github.com/mishanaer/deslop",
+  "revision": "c38287513d3d1e4b04be0d349380633c1a9d49f2",
+  "files": [
+    {
+      "source": "primitives/colors.css",
+      "asset": "colors.css",
+      "source_sha256": "5964ea2c16b05f16ee4cb18718440f973f3be25fe181636862d6f4455d5a5be8",
+      "transform": "unchanged",
+      "asset_sha256": "5964ea2c16b05f16ee4cb18718440f973f3be25fe181636862d6f4455d5a5be8"
+    },
+    {
+      "source": "primitives/layout.css",
+      "asset": "layout.css",
+      "source_sha256": "301ee8cdef70c3842683ba8a0f8f9c8e5ca74e4211451a66fad31cc568df4bf8",
+      "transform": "unchanged",
+      "asset_sha256": "301ee8cdef70c3842683ba8a0f8f9c8e5ca74e4211451a66fad31cc568df4bf8"
+    },
+    {
+      "source": "primitives/fonts/SBSansUI-Regular.otf",
+      "asset": "typography.css",
+      "source_sha256": "53477cca0f2ee700bd8d39ec99bd5be5fd1b87956dc658ea2bd440bff4143faa",
+      "transform": "original OTF bytes embedded as base64; no subsetting",
+      "asset_sha256": "fb9d28d8dcafa6d1ec0dc33ad441a2509d7a12d4c7b5965f88882492b4e9476a"
+    },
+    {
+      "source": "primitives/fonts/SBSansUI-Semibold.otf",
+      "asset": "typography.css",
+      "source_sha256": "2aa482ee9c3a25d17ae8fb20cd5d4079984dbfb4ddea90997faa4db99873d4e9",
+      "transform": "original OTF bytes embedded as base64; no subsetting",
+      "asset_sha256": "fb9d28d8dcafa6d1ec0dc33ad441a2509d7a12d4c7b5965f88882492b4e9476a"
+    },
+    {
+      "source": "primitives/fonts/SBSansUI-Bold.otf",
+      "asset": "typography.css",
+      "source_sha256": "175dc85919480d87c1fd241c867b641fa836d6a96d5b16c701cf81af1c3f8ccf",
+      "transform": "original OTF bytes embedded as base64; no subsetting",
+      "asset_sha256": "fb9d28d8dcafa6d1ec0dc33ad441a2509d7a12d4c7b5965f88882492b4e9476a"
+    },
+    {
+      "source": "primitives/typography.css",
+      "asset": "typography.css",
+      "source_sha256": "ea2cd4538de03414d58cf2c84f55a77c2707392153788790f96c8c1dd75913b5",
+      "transform": "kept interface 400/600/700 font faces and typography tokens; inlined font URLs",
+      "asset_sha256": "fb9d28d8dcafa6d1ec0dc33ad441a2509d7a12d4c7b5965f88882492b4e9476a"
+    },
+    {
+      "source": "primitives/icons/round/line/pencil.svg",
+      "asset": "icons/pencil.svg",
+      "source_sha256": "323ad50ee212cd196790d144f275b5c5183330da1f2c6ff6ec32deacc26e7c56",
+      "transform": "unchanged",
+      "asset_sha256": "323ad50ee212cd196790d144f275b5c5183330da1f2c6ff6ec32deacc26e7c56"
+    },
+    {
+      "source": "primitives/icons/round/line/x.svg",
+      "asset": "icons/x.svg",
+      "source_sha256": "d49828e0e8b2bf25931b3974c9caf6f204eec1a661eea4897722e2f9ac5b9295",
+      "transform": "unchanged",
+      "asset_sha256": "d49828e0e8b2bf25931b3974c9caf6f204eec1a661eea4897722e2f9ac5b9295"
+    },
+    {
+      "source": "primitives/icons/round/line/plus.svg",
+      "asset": "icons/plus.svg",
+      "source_sha256": "20b82f2557ebeafea782004a2202cdec1836ccd3f4238e05f0139f5e63a081dd",
+      "transform": "unchanged",
+      "asset_sha256": "20b82f2557ebeafea782004a2202cdec1836ccd3f4238e05f0139f5e63a081dd"
+    },
+    {
+      "source": "primitives/icons/round/line/check.svg",
+      "asset": "icons/check.svg",
+      "source_sha256": "4d12cfc652ebc0fa52a3d21296df7c098a463b601f83b057bf0b890ac5c910da",
+      "transform": "unchanged",
+      "asset_sha256": "4d12cfc652ebc0fa52a3d21296df7c098a463b601f83b057bf0b890ac5c910da"
+    }
+  ]
+}

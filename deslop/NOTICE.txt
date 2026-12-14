@@ -1,0 +1,7 @@
+Deslop design reference and assets
+https://github.com/mishanaer/deslop/tree/c38287513d3d1e4b04be0d349380633c1a9d49f2/mini-app
+
+Selected primitives and SB Sans Interface fonts are copied from the user-selected deslop repository.
+See provenance.json for exact source paths, hashes and transformations.
+Copyright and ownership remain with their respective authors; this notice grants no additional license.
+Hermes UI components are an HTML/DOM adaptation; the upstream React runtime is not bundled.
